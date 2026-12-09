@@ -4,7 +4,7 @@ on:
   schedule:
     # Runs every 6 hours. Streamlit Cloud's sleep window is as short as
     # ~12 hours of no traffic, so this comfortably beats that.
-    - cron: '0 */6 * * *'
+    - cron: '17 */2 * * *'
   workflow_dispatch: {}   # lets you trigger it manually from the Actions tab
 
 jobs:
