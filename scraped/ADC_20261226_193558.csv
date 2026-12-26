@@ -1,0 +1,5 @@
+source,auctioneer,sale date,sale time,county,address,deposit,status,ad link,venue,occupancy
+ADC,ADC,2027-01-07,1:00 PM,Baltimore County,"6725 Chisholm Drive, Gwynn Oak, MD 21207",100%,Active,https://www.auction.com/details/6725-chisholm-dr-gwynn-oak-md-2271993,Baltimore County - Circuit Court Outside Main Entrance — 401 Bosley Avenue Baltimore,Occupied
+ADC,ADC,2027-01-11,10:00 AM,Prince George's County,"4114 Blacksnake Dr, Temple Hills, MD 20748",100%,Active,https://www.auction.com/details/4114-blacksnake-dr-temple-hills-md-2258960,Prince George's County Courthouse - Outside Main Street entrance — 14735 Main Street Upper Marlboro,Occupied
+ADC,ADC,2027-01-12,10:00 AM,Anne Arundel County,"8013 Silver Fox Drive, Glen Burnie, MD 21061",100%,Active,https://www.auction.com/details/8013-silver-fox-dr-glen-burnie-md-2255881,Anne Arundel County - Circuit Court Front of Courthouse — 8 Church Circle Annapolis,Occupied
+ADC,ADC,2027-01-14,10:00 AM,Harford County,"2346 Darby Court, Bel Air, MD 21015",100%,Active,https://www.auction.com/details/2346-darby-ct-bel-air-md-2257427,Harford County Courthouse - Outside Main Entrance — 20 West Courtland Street Bel Air,Occupied
